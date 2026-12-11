@@ -12,6 +12,8 @@ Tiny Go and Rust libraries, plus a Go CLI, that answer one question:
 
 Maintained by [BillionVerify](https://billionverify.com), where the same disposable-domain data powers the production `/v1/verify/disposable` endpoint.
 
+To check addresses without writing code, the free [BillionVerify Email Checker](https://billionverify.com/email-checker) checks lists of up to 1,000 addresses: it tests format, domain mail records, disposable domains and role names. No sign-up or credit card needed.
+
 ---
 
 ## Install
@@ -164,6 +166,7 @@ See `RELEASE.md` for the pre-tag checklist.
 ## BillionVerify API — free disposable check
 
 - **Free:** `/v1/verify/disposable` does not consume credits.
+- **No code:** the free [BillionVerify Email Checker](https://billionverify.com/email-checker) checks if an email address is valid, including disposable domains.
 - **Documentation:** [Disposable Email Check API reference](https://billionverify.com/docs/api-reference#disposable-email-check).
 
 If you want to skip embedding the list, call the hosted BillionVerify endpoint directly. It performs only the disposable-domain lookup; it does not call SMTP, MX, or the verification cache.
